@@ -1,0 +1,45 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+ font-family: 'Roboto', sans-serif;
+padding: 50px 20px;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+}
+
+
+.main {
+    display: flex;
+    gap: 40px;
+}
+
+
+.alt{
+    display: flex;
+    align-items: center;
+    gap: 50px; 
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+.stat-text {
+    display: flex;
+    flex-direction: column;
+}
+
+
+

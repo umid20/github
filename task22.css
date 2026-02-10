@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: white;
+}
+
+.basliq {
+    text-align: center;
+    padding: 60px 80px;
+}
+
+.topspelling {
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.basliq h2 {
+    color: black;
+    margin-bottom: 60px;
+}
+
+.kartlar {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+.kart {
+    width: 300px;
+    background: white;
+    overflow: hidden;
+    border-radius:10px ;
+}
+
+
+
+.kart img {
+    width: 100%;
+    height: 220px;
+ 
+}
+
+
+.qutu {
+    display: flex;
+    justify-content: space-between;
+    color: black;
+}
+
+.qiymet {
+    color: #5e6282;
+}
+

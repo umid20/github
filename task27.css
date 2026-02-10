@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+header {
+    background-color: aqua;
+    color: white;
+    padding: 15px 50px;
+}
+
+
+
+.link a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: gray;
+}
+
+
+.qutu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+   
+.kart {
+    background: white;
+    border-radius: 15px; 
+    overflow: hidden; 
+    
+  
+}
+
+
+.ic {
+    text-align: center;
+}
+
+.kart h3 {
+    color: grey;
+}
+
+.kart p {
+    color: grey;
+}
+
+
+
+
+.yasil { 
+    background-color: green;
+    display: inline-block;    
+    text-decoration: none;    
+    padding: 10px 30px;       
+    border-radius: 5px;       
+    color: white ;  
+} 
+
+
+.sari{ 
+    background-color: yellow; 
+    display: inline-block;    
+    text-decoration: none;    
+    padding: 10px 30px;       
+    border-radius: 5px;       
+    color: white ;  
+}
+
+
+
+.qirmizi{ 
+    background-color: red; 
+    display: inline-block;    
+    text-decoration: none;    
+    padding: 10px 30px;       
+    border-radius: 5px;       
+    color: white ;  
+}  
+
+    

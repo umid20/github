@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.bakery {
+    background-color: black;
+    background : url(./image5.jpg);
+    padding: 80px 50px 120px;
+    flex-direction: column;
+    align-items: center;      
+    height: 400px;
+    text-align: center;
+}
+
+.bakery h1 {
+    color: white;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 70px;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    width: 250px;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+  
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: black;
+}
+
+.card p {
+    color: gray;
+    margin-bottom: 18px;
+}
+
+.card a {
+    color: gray;
+}
+
+.footer {
+    width: 5;
+    background-color: lightgray;
+    text-align: center;
+    padding: 30px;
+    color: black;
+    border-top: 1px solid gray;
+}
+
+footer a {
+    color: black;
+    text-decoration: underline;
+}
+

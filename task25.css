@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Task25 {
+    margin: 100px;
+    width: 100px;
+    height: 100px;
+    border: 15px solid gray;
+    border-top: 15px solid white ;
+    border-radius: 50px;
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

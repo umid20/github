@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+}
+h1{
+    margin-bottom: 50px;
+}
+.qutular{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.qutu1{
+    width: 320px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+.qutu2{
+    width: 320px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+   
+}
+.qutu3{
+    width: 320px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+   
+}
+.qutu1 img{
+    width: 100%;
+    height: 100%;
+   transition: 1s;
+}
+.qutu2 img{
+     width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+.qutu3 img{
+     width: 100%;
+    height: 100%;
+     transition: 1s;
+}
+.qutu1:hover img{
+filter: brightness(60%);
+filter: contrast(120%);
+filter: saturate(250%);
+transform: scale(1.5);
+transition: 1s;
+}
+.qutu2:hover img{
+filter: brightness(60%);
+filter: contrast(120%);
+filter: saturate(250%);
+transform: scale(1.5);
+transition: 1s;
+}
+.qutu3:hover img{
+filter: brightness(60%);
+filter: contrast(120%);
+filter: saturate(250%);
+transform: scale(1.5);
+transition: 1s;
+}
